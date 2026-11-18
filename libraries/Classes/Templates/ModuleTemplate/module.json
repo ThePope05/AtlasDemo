@@ -1,0 +1,7 @@
+{
+	"name": "MODULE_NAME",
+	"version": "0.1",
+	"main": "MODULE_NAME",
+	"routes": true,
+	"migrations": false
+}
