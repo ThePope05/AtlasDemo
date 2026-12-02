@@ -5,7 +5,7 @@ namespace App\Controllers;
 use App\Models\CategoryModel;
 use App\Models\IngredientModel;
 use App\Models\RecipeModel;
-use Libraries\Classes\Mvc\Controller;
+use Framework\Classes\Mvc\Controller;
 
 class RecipeController extends Controller
 {

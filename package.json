@@ -1,6 +1,7 @@
 {
 	"scripts": {
-		"dev": "node libraries/classes/FileCompiler/sass-watch.js"
+		"dev": "node Framework/Classes/FileCompiler/sass-watch.js",
+		"build": "node Framework/Classes/FileCompiler/sass-watch.js --build"
 	},
 	"devDependencies": {
 		"sass": "^1.97.3"

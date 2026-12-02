@@ -2,8 +2,8 @@
 
 namespace App\Models;
 
-use Libraries\Classes\Database\QueryBuilder;
-use Libraries\Classes\Mvc\Model;
+use Framework\Classes\Database\QueryBuilder;
+use Framework\Classes\Mvc\Model;
 
 class RecipeModel extends Model
 {

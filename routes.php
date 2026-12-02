@@ -5,7 +5,7 @@ use App\Controllers\RecipeController;
 use App\Middlewares\AuthMiddleware;
 use App\Middlewares\CsrfMiddleware;
 use App\Middlewares\GuestMiddleware;
-use Libraries\Classes\Routing\Route;
+use Framework\Classes\Routing\Route;
 
 Route::Get("/", [RecipeController::class, "Index"]);
 

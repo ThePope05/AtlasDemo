@@ -3,7 +3,7 @@
 namespace App\Controllers;
 
 use App\Models\UserModel;
-use Libraries\Classes\Mvc\Controller;
+use Framework\Classes\Mvc\Controller;
 
 class AuthController extends Controller
 {

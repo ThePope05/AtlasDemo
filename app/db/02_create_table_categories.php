@@ -1,6 +1,6 @@
 <?php
 
-use Libraries\Classes\Database\SchemaBuilder;
+use Framework\Classes\Database\SchemaBuilder;
 
 return new class {
 
